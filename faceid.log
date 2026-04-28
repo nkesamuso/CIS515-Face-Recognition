@@ -1,0 +1,184 @@
+18:14:36 [INFO] FaceDetector initialised — model: face-detection-mik1i/1
+18:14:52 [INFO] FaceDetector initialised — model: face-detection-mik1i/1
+18:14:54 [ERROR] API error 403: {"message":"Forbidden"}
+18:14:59 [INFO] FaceDetector initialised — model: face-detection-mik1i/1
+18:15:22 [INFO] FaceDetector initialised — model: 
+18:15:32 [INFO] FaceDetector initialised — model: cis-515/1
+18:15:39 [INFO] FaceDetector initialised — model: cis-515/1
+18:15:52 [INFO] FaceDetector initialised — model: cis-515/1
+18:16:01 [INFO] FaceDetector initialised — model: cis-515/1
+18:16:39 [INFO] FaceDetector initialised — model: cis-515/1
+18:16:51 [INFO] FaceDetector initialised — model: cis-515/1
+18:16:55 [INFO] FaceDetector initialised — model: cis-515/1
+18:16:59 [INFO] FaceDetector initialised — model: cis-515/1
+18:17:06 [INFO] FaceDetector initialised — model: cis-515/1
+18:17:09 [INFO] FaceDetector initialised — model: cis-515/1
+18:17:19 [INFO] FaceDetector initialised — model: cis-515/1
+18:21:49 [INFO] FaceDetector initialised — model: cis-515/1
+18:21:54 [INFO] FaceDetector initialised — model: cis-515/1
+18:22:05 [INFO] FaceDetector initialised — model: cis-515/1
+18:22:58 [INFO] FaceDetector initialised — model: cis-515/1
+19:34:54 [INFO] Loading FaceNet model (device: cpu) ...
+19:35:01 [INFO] FaceNet ready.
+19:35:01 [INFO] Starting enrollment — found 4 person(s).
+19:35:01 [INFO] Enrolling Alex Ababu (44 image(s)) ...
+19:35:24 [INFO]   ✓ Alex Ababu — 44 valid embedding(s) stored.
+19:35:24 [INFO] Enrolling Joey Wu (39 image(s)) ...
+19:35:27 [WARNING]   No face detected in photo13.jpg — skipping.
+19:35:38 [WARNING]   No face detected in photo34.jpg — skipping.
+19:35:39 [WARNING]   No face detected in photo36.jpg — skipping.
+19:35:40 [WARNING]   No face detected in photo38.jpg — skipping.
+19:35:45 [INFO]   ✓ Joey Wu — 35 valid embedding(s) stored.
+19:35:45 [INFO] Enrolling NKesa Muso (17 image(s)) ...
+19:35:48 [WARNING]   No face detected in photo11.jpg — skipping.
+19:35:53 [WARNING]   No face detected in photo3.jpg — skipping.
+19:35:59 [WARNING]   No face detected in photo8.jpg — skipping.
+19:36:00 [INFO]   ✓ NKesa Muso — 14 valid embedding(s) stored.
+19:36:00 [INFO] Enrolling Venkata Batchu (20 image(s)) ...
+19:36:07 [INFO]   ✓ Venkata Batchu — 20 valid embedding(s) stored.
+19:36:07 [INFO] Identity database saved → identity_db.pkl  (4 people)
+19:36:07 [INFO] Enrollment complete — 4 person(s) in database.
+19:36:07 [INFO] ─── Identity Database ───────────────────
+19:36:07 [INFO]   Alex Ababu            44 embedding(s)
+19:36:07 [INFO]   Joey Wu               35 embedding(s)
+19:36:07 [INFO]   NKesa Muso            14 embedding(s)
+19:36:07 [INFO]   Venkata Batchu        20 embedding(s)
+19:36:07 [INFO] ─────────────────────────────────────────
+19:37:40 [INFO] FaceDetector initialised — model: cis-515/1
+19:37:40 [INFO] Loading FaceNet model (device: cpu) ...
+19:37:41 [INFO] FaceNet ready.
+19:38:42 [INFO] Loading FaceNet model (device: cpu) ...
+19:38:42 [INFO] FaceNet ready.
+19:38:42 [INFO] Starting enrollment — found 4 person(s).
+19:38:42 [INFO] Enrolling Alex Ababu (44 image(s)) ...
+19:39:02 [INFO]   ✓ Alex Ababu — 44 valid embedding(s) stored.
+19:39:02 [INFO] Enrolling Joey Wu (39 image(s)) ...
+19:39:04 [WARNING]   No face detected in photo13.jpg — skipping.
+19:39:14 [WARNING]   No face detected in photo34.jpg — skipping.
+19:39:15 [WARNING]   No face detected in photo36.jpg — skipping.
+19:39:16 [WARNING]   No face detected in photo38.jpg — skipping.
+19:39:22 [INFO]   ✓ Joey Wu — 35 valid embedding(s) stored.
+19:39:22 [INFO] Enrolling NKesa Muso (17 image(s)) ...
+19:39:25 [WARNING]   No face detected in photo11.jpg — skipping.
+19:39:29 [WARNING]   No face detected in photo3.jpg — skipping.
+19:39:34 [WARNING]   No face detected in photo8.jpg — skipping.
+19:39:35 [INFO]   ✓ NKesa Muso — 14 valid embedding(s) stored.
+19:39:35 [INFO] Enrolling Venkata Batchu (20 image(s)) ...
+19:39:45 [INFO]   ✓ Venkata Batchu — 20 valid embedding(s) stored.
+19:39:45 [INFO] Identity database saved → identity_db.pkl  (4 people)
+19:39:45 [INFO] Enrollment complete — 4 person(s) in database.
+19:39:45 [INFO] ─── Identity Database ───────────────────
+19:39:45 [INFO]   Alex Ababu            44 embedding(s)
+19:39:45 [INFO]   Joey Wu               35 embedding(s)
+19:39:45 [INFO]   NKesa Muso            14 embedding(s)
+19:39:45 [INFO]   Venkata Batchu        20 embedding(s)
+19:39:45 [INFO] ─────────────────────────────────────────
+19:40:23 [INFO] FaceDetector initialised — model: cis-515/1
+19:40:23 [INFO] Loading FaceNet model (device: cpu) ...
+19:40:24 [INFO] FaceNet ready.
+19:41:43 [INFO] Loading FaceNet model (device: cpu) ...
+19:41:43 [INFO] FaceNet ready.
+19:41:43 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:41:43 [INFO] Starting enrollment — found 4 person(s).
+19:41:43 [INFO] Enrolling Alex Ababu (44 image(s)) ...
+19:42:04 [INFO]   ✓ Alex Ababu — 44 valid embedding(s) stored.
+19:42:04 [INFO] Enrolling Joey Wu (39 image(s)) ...
+19:42:06 [WARNING]   No face detected in photo13.jpg — skipping.
+19:42:17 [WARNING]   No face detected in photo34.jpg — skipping.
+19:42:19 [WARNING]   No face detected in photo36.jpg — skipping.
+19:42:20 [WARNING]   No face detected in photo38.jpg — skipping.
+19:42:24 [INFO]   ✓ Joey Wu — 35 valid embedding(s) stored.
+19:42:24 [INFO] Enrolling NKesa Muso (17 image(s)) ...
+19:42:28 [WARNING]   No face detected in photo11.jpg — skipping.
+19:42:32 [WARNING]   No face detected in photo3.jpg — skipping.
+19:42:37 [WARNING]   No face detected in photo8.jpg — skipping.
+19:42:38 [INFO]   ✓ NKesa Muso — 14 valid embedding(s) stored.
+19:42:38 [INFO] Enrolling Venkata Batchu (20 image(s)) ...
+19:42:45 [INFO]   ✓ Venkata Batchu — 20 valid embedding(s) stored.
+19:42:45 [INFO] Identity database saved → identity_db.pkl  (4 people)
+19:42:45 [INFO] Enrollment complete — 4 person(s) in database.
+19:42:45 [INFO] ─── Identity Database ───────────────────
+19:42:45 [INFO]   Alex Ababu            44 embedding(s)
+19:42:45 [INFO]   Joey Wu               35 embedding(s)
+19:42:45 [INFO]   NKesa Muso            14 embedding(s)
+19:42:45 [INFO]   Venkata Batchu        20 embedding(s)
+19:42:45 [INFO] ─────────────────────────────────────────
+19:44:09 [INFO] FaceDetector initialised — model: YOUR_WORKSPACE/YOUR_PROJECT/1
+19:44:09 [INFO] Loading FaceNet model (device: cpu) ...
+19:44:09 [INFO] FaceNet ready.
+19:44:09 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:44:25 [INFO] FaceDetector initialised — model: cis-515/1
+19:44:25 [INFO] Loading FaceNet model (device: cpu) ...
+19:44:26 [INFO] FaceNet ready.
+19:44:26 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:46:23 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:49:24 [INFO] Loading FaceNet model (device: cpu) ...
+19:49:24 [INFO] FaceNet ready.
+19:49:24 [INFO] Starting enrollment — found 4 person(s).
+19:49:24 [INFO] Enrolling Alex Ababu (44 image(s)) ...
+19:49:42 [INFO]   ✓ Alex Ababu — 44 valid embedding(s) stored.
+19:49:42 [INFO] Enrolling Joey Wu (39 image(s)) ...
+19:49:45 [WARNING]   No face detected in photo13.jpg — skipping.
+19:49:54 [WARNING]   No face detected in photo34.jpg — skipping.
+19:49:56 [WARNING]   No face detected in photo36.jpg — skipping.
+19:49:57 [WARNING]   No face detected in photo38.jpg — skipping.
+19:50:01 [INFO]   ✓ Joey Wu — 35 valid embedding(s) stored.
+19:50:01 [INFO] Enrolling NKesa Muso (17 image(s)) ...
+19:50:04 [WARNING]   No face detected in photo11.jpg — skipping.
+19:50:09 [WARNING]   No face detected in photo3.jpg — skipping.
+19:50:13 [WARNING]   No face detected in photo8.jpg — skipping.
+19:50:14 [INFO]   ✓ NKesa Muso — 14 valid embedding(s) stored.
+19:50:14 [INFO] Enrolling Venkata Batchu (20 image(s)) ...
+19:50:21 [INFO]   ✓ Venkata Batchu — 20 valid embedding(s) stored.
+19:50:21 [INFO] Identity database saved → identity_db.pkl  (4 people)
+19:50:21 [INFO] Enrollment complete — 4 person(s) in database.
+19:50:21 [INFO] ─── Identity Database ───────────────────
+19:50:21 [INFO]   Alex Ababu            44 embedding(s)
+19:50:21 [INFO]   Joey Wu               35 embedding(s)
+19:50:21 [INFO]   NKesa Muso            14 embedding(s)
+19:50:21 [INFO]   Venkata Batchu        20 embedding(s)
+19:50:21 [INFO] ─────────────────────────────────────────
+19:51:41 [INFO] FaceDetector initialised — model: YOUR_WORKSPACE/YOUR_PROJECT/1
+19:51:41 [INFO] Loading FaceNet model (device: cpu) ...
+19:51:41 [INFO] FaceNet ready.
+19:51:41 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:51:51 [INFO] FaceDetector initialised — model: cis-515/1
+19:51:51 [INFO] Loading FaceNet model (device: cpu) ...
+19:51:51 [INFO] FaceNet ready.
+19:51:51 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:55:21 [INFO] FaceDetector initialised — model: cis-515/1
+19:55:21 [INFO] Loading FaceNet model (device: cpu) ...
+19:55:21 [INFO] FaceNet ready.
+19:55:21 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:55:27 [INFO] FaceDetector initialised — model: cis-515/1
+19:55:27 [INFO] Loading FaceNet model (device: cpu) ...
+19:55:27 [INFO] FaceNet ready.
+19:55:27 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:55:32 [INFO] FaceDetector initialised — model: cis-515/1
+19:55:32 [INFO] Loading FaceNet model (device: cpu) ...
+19:55:32 [INFO] FaceNet ready.
+19:55:32 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:57:43 [INFO] FaceDetector initialised — model: cis-515/1
+19:57:43 [INFO] Loading FaceNet model (device: cpu) ...
+19:57:43 [INFO] FaceNet ready.
+19:57:43 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:57:49 [INFO] FaceDetector initialised — model: cis-515/1
+19:57:49 [INFO] Loading FaceNet model (device: cpu) ...
+19:57:49 [INFO] FaceNet ready.
+19:57:49 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:58:03 [INFO] FaceDetector initialised — model: cis-515/1
+19:58:03 [INFO] Loading FaceNet model (device: cpu) ...
+19:58:03 [INFO] FaceNet ready.
+19:58:03 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:58:07 [INFO] FaceDetector initialised — model: cis-515/1
+19:58:07 [INFO] Loading FaceNet model (device: cpu) ...
+19:58:07 [INFO] FaceNet ready.
+19:58:07 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:58:08 [INFO] FaceDetector initialised — model: cis-515/1
+19:58:08 [INFO] Loading FaceNet model (device: cpu) ...
+19:58:09 [INFO] FaceNet ready.
+19:58:09 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
+19:58:15 [INFO] FaceDetector initialised — model: cis-515/1
+19:58:15 [INFO] Loading FaceNet model (device: cpu) ...
+19:58:15 [INFO] FaceNet ready.
+19:58:15 [INFO] Identity database loaded — 4 known person(s): Alex Ababu, Joey Wu, NKesa Muso, Venkata Batchu
